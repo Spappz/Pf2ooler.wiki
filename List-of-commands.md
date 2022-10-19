@@ -1,6 +1,6 @@
 Pf2ooler has many commands available. This page keeps a record of all of them in a tree-like structure. Commands you can actually run (terminal nodes) are in **`bold`**. Command options are in _`italic`_.
 
-> _`secret`:_ _All_ commands have a _`secret`_ option, which [hides the response](https://support.discord.com/hc/en-us/articles/1500000580222-Ephemeral-Messages-FAQ) from everyone else when set to 'Yes'.
+> _`secret`:_ _All_ commands have a _`secret`_ option, which [hides the response](https://support.discord.com/hc/en-us/articles/1500000580222-Ephemeral-Messages-FAQ) from everyone else when set to "Yes".
 
 # General
 
