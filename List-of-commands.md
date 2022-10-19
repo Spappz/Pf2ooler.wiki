@@ -2,7 +2,7 @@ Pf2ooler has many commands available. This page keeps a record of all of them in
 
 > _`secret`:_ _All_ commands have a _`secret`_ option, which [hides the response](https://support.discord.com/hc/en-us/articles/1500000580222-Ephemeral-Messages-FAQ) from everyone else when set to 'Yes'.
 
-# General commands
+# General
 
 - **`/help`**\
   Displays some basic information about the bot, a quick-start guide to its use, and provides links to the support server.
@@ -16,7 +16,7 @@ Pf2ooler has many commands available. This page keeps a record of all of them in
 - **`/stats`**\
   Displays a count of each data-type that Pf2ooler has available, plus its version number, current uptime, and source data version.
 
-# Data-look-up commands
+# Data look-up
 
 - `/lookup`\
   All the data-look-up commands are in this group.
@@ -85,7 +85,7 @@ Pf2ooler has many commands available. This page keeps a record of all of them in
     - **`/lookup weapon group`**\
       Looks up a critical specialisation group's effect.
 
-# Dice-roll commands
+# Dice-rolling
 
 The syntax for the `/roll` commands can be confusing given how many options are available, so I recommend experimenting a bit to get a feel.
 
