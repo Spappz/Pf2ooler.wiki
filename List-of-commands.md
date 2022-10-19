@@ -1,20 +1,22 @@
-# List of commands
-
 Pf2ooler has many commands available. This page keeps a record of all of them in a tree-like structure. Commands you can actually run (terminal nodes) are in **`bold`**. Command options are in _`italic`_.
 
 Note that _all_ commands have a `secret` option, which [hides the response](https://support.discord.com/hc/en-us/articles/1500000580222-Ephemeral-Messages-FAQ) from everyone else when set to 'Yes'.
 
+# General commands
+
 - **`/help`**\
   Displays some basic information about the bot, a quick-start guide to its use, and provides links to the support server.
-
-- **`/stats`**\
-  Displays a count of each data-type that Pf2ooler has available, plus its version number, current uptime, and source data version.
 
 - **`/donate`**\
   Displays a personal message from me about how to support the project 😊
 
 - **`/license`**\
   Displays licenses and other legal information.
+
+- **`/stats`**\
+  Displays a count of each data-type that Pf2ooler has available, plus its version number, current uptime, and source data version.
+
+# Dice-roll commands
 
 - `/roll`\
   All dice-, card-, and randomness-related commands are in this group.
@@ -40,6 +42,8 @@ Note that _all_ commands have a `secret` option, which [hides the response](http
 
   - **`/roll character`**\
     Rolls 4d6dl1 six times. Useful if you're using the [Rolling Ability Scores](https://pf2oo.ls/variantrules.html#rolling%20ability%20scores_crb) variant rule.
+
+# Data-look-up commands
 
 - `/lookup`\
   All the data-look-up commands are in this group.
