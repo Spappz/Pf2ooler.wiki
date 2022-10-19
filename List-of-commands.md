@@ -104,12 +104,12 @@ The syntax for the `/roll` commands can be confusing given how many options are 
     > _`dc`:_ If you enter a DC for the check, Pf2ooler will also display it and the degree of success.\
     > _`count`:_ By default, the command only makes one check. You can use this option to make it roll more.
 
+  - **`/roll character`**\
+    Rolls 4d6dl1 six times. Useful if you're using the [Rolling Ability Scores](https://pf2oo.ls/variantrules.html#rolling%20ability%20scores_crb) variant rule.
+
   - **`/roll recovery`**\
     This is a shortcut for rolling a [recovery check](https://pf2oo.ls/quickreference#bookref-quick,3,recovery%20checks,0). The recovery DC is calculated automatically.
     > _`dying` (required):_ Your current dying value.\
     > _`toughness`:_ Set this to "Yes" if you have the [Toughness](https://pf2oo.ls/feats.html#toughness_crb) feat.\
     > _`defy_death`:_ Set this to "Yes" if you have the [Defy Death](https://pf2oo.ls/feats.html#defy%20death_loag) feat.\
     > _`mountains_stoutness`:_ Set this to "Yes" if you have the [Mountain's Stoutness](https://pf2oo.ls/feats.html#mountain's%20stoutness_crb) feat.
-
-  - **`/roll character`**\
-    Rolls 4d6dl1 six times. Useful if you're using the [Rolling Ability Scores](https://pf2oo.ls/variantrules.html#rolling%20ability%20scores_crb) variant rule.
