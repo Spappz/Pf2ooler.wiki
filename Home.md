@@ -1,4 +1,6 @@
-**Welcome to the Pf2ooler wiki!** Useful information about the bot ~~should~~ will be documented here.
+**Welcome to the Pf2ooler wiki!**
+
+Useful information about the bot ~~should~~ will be documented here. Right now, though, this is just the [list of available commands](/list-of-commands).
 
 # I want to ...
 
