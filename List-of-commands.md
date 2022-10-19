@@ -109,7 +109,7 @@ The syntax for the `/roll` commands can be confusing given how many options are 
     > _`dying` (required):_ Your current dying value.\
     > _`toughness`:_ Set this to "Yes" if you have the [Toughness](https://pf2oo.ls/feats.html#toughness_crb) feat.\
     > _`defy_death`:_ Set this to "Yes" if you have the [Defy Death](https://pf2oo.ls/feats.html#defy%20death_loag) feat.\
-    > _`mountains_stoutness`:_ Set this to "Yes" if you have the [Defy Death](https://pf2oo.ls/feats.html#mountain's%20stoutness_crb) feat.
+    > _`mountains_stoutness`:_ Set this to "Yes" if you have the [Mountain's Stoutness](https://pf2oo.ls/feats.html#mountain's%20stoutness_crb) feat.
 
   - **`/roll character`**\
     Rolls 4d6dl1 six times. Useful if you're using the [Rolling Ability Scores](https://pf2oo.ls/variantrules.html#rolling%20ability%20scores_crb) variant rule.
