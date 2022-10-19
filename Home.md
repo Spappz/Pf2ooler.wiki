@@ -1,6 +1,8 @@
 **Welcome to the Pf2ooler wiki!**
 
-Useful information about the bot ~~should~~ will be documented here. Right now, though, this is just the [list of available commands](https://github.com/Spappz/Pf2ooler/wiki/List-of-commands).
+Useful information about the bot ~~should~~ will be documented here. Right now, though, this is just the [list of available commands](https://github.com/Spappz/Pf2ooler/wiki/List-of-commands). Otherwise, you've got a bit of a FAQ below.
+
+---
 
 # I want to ...
 
