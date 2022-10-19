@@ -1,0 +1,41 @@
+**Welcome to the Pf2ooler wiki!** Useful information about the bot ~~should~~ will be documented here.
+
+# I want to ...
+
+## ... invite the bot
+
+If you share a server with Pf2ooler, click on its profile. There should be an "Add to server" button you can press.
+
+If you don't share a server or are having trouble with the bot, you can use [this](https://discord.com/api/oauth2/authorize?client_id=990745942993027102&permissions=274878187520&scope=bot%20applications.commands) link, but be aware that the "Add to server" button is a generally better move if possible.
+
+## ... follow updates
+
+Bot news is announced in the **#pf2ooler** channel of the [Pf2eTools Discord server](https://discord.gg/2hzNxErtVu). Grab the `@Tooler` role from **#role-selection** if you want to be pinged when this occurs (promise no spam!), or subscribe to the **#pf2ooler** channel have announcements cross-posted to another server (even if you leave the Pf2eTools server).
+
+## ... report a bug or typo
+
+In the interest of my sanity, you can get my attention in just one place: the [Pf2eTools Discord server](https://discord.gg/2hzNxErtVu). We've got some systems set up there to keep things organised. The best course of action for reporting errors depends on whether the problem is with a `/lookup` embed or not.
+
+#### A `/lookup` embed has an error
+
+Pf2ooler sources its `/lookup` data from [Pf2eTools](https://github.com/Pf2eToolsOrg/Pf2eTools/). This means that if there's a problem in their data, that problem transfers to Pf2ooler. So, if the problem is just a typo, first check if it also exists in [Pf2eTools](https://pf2oo.ls). If so, report it to them via the **#typos** channel, and once it's fixed Pf2ooler will update to match.
+
+If [Pf2eTools](https://pf2oo.ls) doesn't show the typo, then please make a bug report via `/bugreport identifier:Pf2ooler`.
+
+(Please note that, due to Discord limitations, some formatting can't yet be displayed. This includes tables and embedded statblocks. Until I figure out a workaround, this is less a bug and more ~~a feature~~ just the way things are. Ideas welcome though!)
+
+#### Something else is wrong
+
+Please make a bug report via `/bugreport identifier:Pf2ooler`.
+
+## ... make a suggestion
+
+Suggestions are tracked in the [Pf2eTools Discord server](https://discord.gg/2hzNxErtVu), where you can use `/featurerequest identifier:Pf2ooler` to fill out a suggestion form. All ideas are welcome, though please do search through **#suggestions** to ensure you're not duplicating anything!
+
+## ... ask a question
+
+Just drop a message in the **#pf2ooler** channel of the [Pf2eTools Discord server](https://discord.gg/2hzNxErtVu). I'll get to you when I can!
+
+## ... support the developer
+
+[Thank you](https://ko-fi.com/spappz) 🫂
