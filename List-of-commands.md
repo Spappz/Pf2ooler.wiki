@@ -1,6 +1,6 @@
 Pf2ooler has many commands available. This page keeps a record of all of them in a tree-like structure. Commands you can actually run (terminal nodes) are in **`bold`**. Command options are in _`italic`_.
 
-Note that _all_ commands have a `secret` option, which [hides the response](https://support.discord.com/hc/en-us/articles/1500000580222-Ephemeral-Messages-FAQ) from everyone else when set to 'Yes'.
+> _`secret`:_ _All_ commands have a _`secret`_ option, which [hides the response](https://support.discord.com/hc/en-us/articles/1500000580222-Ephemeral-Messages-FAQ) from everyone else when set to 'Yes'.
 
 # General commands
 
@@ -16,7 +16,78 @@ Note that _all_ commands have a `secret` option, which [hides the response](http
 - **`/stats`**\
   Displays a count of each data-type that Pf2ooler has available, plus its version number, current uptime, and source data version.
 
+# Data-look-up commands
+
+- `/lookup`\
+  All the data-look-up commands are in this group.
+  > _`name` (required):_ All `/lookup` commands require the name of the thing you're trying to look up. This name doesn't need to be complete (e.g. "bnob" will match [Hobnobber](https://pf2oo.ls/feats.html#hobnobber_crb)), but it does need to be spelt correctly (e.g. "honbobber" will _not_ match).
+
+  - **`/lookup action`**\
+  Looks up an action or activity. Note this isn't limited to basic actions!
+
+  - **`/lookup affliction`**\
+  Looks up a curse, disease, or other affliction.
+
+  - **`/lookup ancestry`**\
+  Looks up an ancestry.
+
+  - **`/lookup background`**\
+  Looks up a background.
+
+  - **`/lookup class`**\
+  Looks up a class. Currently, this just responds with the class' HP and sidebar information (starting proficiencies, etc.).
+
+  - **`/lookup condition`**\
+  Looks up a condition.
+
+  - `/lookup creature`\
+  Creature-specific commands are in this group, although currently it's a bit sparse!
+
+    - **`/lookup creature ability`**\
+    Looks up a standard creature ability, such as [Darkvision](https://pf2oo.ls/abilities.html#darkvision_b1) or [Swallow Whole](https://pf2oo.ls/abilities.html#swallow%20whole_b1).
+
+  - `/lookup deity`\
+  Deity-specific commands are in this group.
+
+    - **`/lookup deity avatar`**\
+    Looks up a deity's battle form for the [_avatar_](https://pf2oo.ls/spells.html#avatar_crb) spell.
+
+    - **`/lookup deity intercession`**\
+    Looks up the standard divine intercessions a deity offers.
+
+    - **`/lookup deity statblock`**\
+    Looks up a deity's statblock. This uses the standard form introduced in _Lost Omens: Gods & Magic_, so some 'unique' statistics, such as Sacred Animal, aren't included.
+
+  - **`/lookup feat`**\
+    Looks up a feat.
+
+  - **`/lookup heritage`**\
+    Looks up a heritage, including versatile heritages.
+
+  - **`/lookup ritual`**\
+    Looks up a ritual.
+
+  - **`/lookup skill`**\
+    Looks up the description for a skill, including a summary of its skill actions.
+
+  - **`/lookup spell`**\
+    Looks up a spell.
+
+  - **`/lookup subclass`**\
+    Looks up a subclass, such as a barbarian's instinct or a sorcerer's bloodline. This shows all features the subclass confers.
+
+  - **`/lookup trait`**\
+    Looks up a trait.
+
+  - `/lookup weapon`\
+    This group is a bit of a dummy, only existing so `/lookup weapon group` reads intuitively.
+
+    - **`/lookup weapon group`**\
+      Looks up a critical specialisation group's effect.
+
 # Dice-roll commands
+
+The syntax for the `/roll` commands can be confusing given how many options are available, so I recommend experimenting a bit to get a feel.
 
 - `/roll`\
   All dice-, card-, and randomness-related commands are in this group.
@@ -42,10 +113,3 @@ Note that _all_ commands have a `secret` option, which [hides the response](http
 
   - **`/roll character`**\
     Rolls 4d6dl1 six times. Useful if you're using the [Rolling Ability Scores](https://pf2oo.ls/variantrules.html#rolling%20ability%20scores_crb) variant rule.
-
-# Data-look-up commands
-
-- `/lookup`\
-  All the data-look-up commands are in this group.
-
-  - **`/lookup ability`**
