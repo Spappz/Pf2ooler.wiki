@@ -2,19 +2,22 @@ Pf2ooler has many commands available. This page keeps a record of all of them in
 
 > _`secret`:_ _All_ commands have a _`secret`_ option, which [hides the response](https://support.discord.com/hc/en-us/articles/1500000580222-Ephemeral-Messages-FAQ) from everyone else when set to "Yes".
 
-# General
+# General information
 
-- **`/help`**\
-  Displays some basic information about the bot, a quick-start guide to its use, and provides links to the support server.
+- `/view`\
+  Commands in this group display static information.
+
+  - **`/view help`**\
+    Displays some basic information about the bot, a quick-start guide to its use, and provides links to the support server.
+
+  - **`/view licenses`**\
+    Displays licenses and other legal information.
+
+  - **`/view stats`**\
+    Displays a count of each data-type that Pf2ooler has available, plus its version number, current uptime, and source data version.
 
 - **`/donate`**\
   Displays a personal message from me about how to support the project 😊
-
-- **`/license`**\
-  Displays licenses and other legal information.
-
-- **`/stats`**\
-  Displays a count of each data-type that Pf2ooler has available, plus its version number, current uptime, and source data version.
 
 # Data look-up
 
@@ -23,7 +26,7 @@ Pf2ooler has many commands available. This page keeps a record of all of them in
   > _`name` (required):_ All `/lookup` commands require the name of the thing you're trying to look up. This name doesn't need to be complete (e.g. "bnob" will match [Hobnobber](https://pf2oo.ls/feats.html#hobnobber_crb)), but it does need to be spelt correctly (e.g. "honbobber" will _not_ match).
 
   - **`/lookup action`**\
-  Looks up an action or activity. Note this isn't limited to basic actions!
+  Looks up an action or activity. Note this isn't limited to just basic actions; actions specific to classes, ancestries, etc. are included, as are some actions in adventure paths.
 
   - **`/lookup affliction`**\
   Looks up a curse, disease, or other affliction.
@@ -58,6 +61,12 @@ Pf2ooler has many commands available. This page keeps a record of all of them in
     - **`/lookup deity statblock`**\
     Looks up a deity's statblock. This uses the standard form introduced in _Lost Omens: Gods & Magic_, so some 'unique' statistics, such as Sacred Animal, aren't included.
 
+  - `/lookup familiar`\
+    Familiar-specific commands are in this group.
+
+    - **`/lookup familiar ability`**\
+      Looks up a familiar ability.
+
   - **`/lookup feat`**\
     Looks up a feat.
 
@@ -85,12 +94,12 @@ Pf2ooler has many commands available. This page keeps a record of all of them in
     - **`/lookup weapon group`**\
       Looks up a critical specialisation group's effect.
 
-# Dice-rolling
+# Dice-rolling and randomness
 
 The syntax for the `/roll` commands can be confusing given how many options are available, so I recommend experimenting a bit to get a feel.
 
 - `/roll`\
-  All dice-, card-, and randomness-related commands are in this group.
+  All dice- and randomness-related commands are in this group.
   > _`description`:_ All `/roll` commands let you include a description, which will be posted along with the result. Useful if you want a record of what the roll was for.
 
   - **`/roll dice`**\
@@ -112,4 +121,19 @@ The syntax for the `/roll` commands can be confusing given how many options are 
     > _`dying` (required):_ Your current dying value.\
     > _`toughness`:_ Set this to "Yes" if you have the [Toughness](https://pf2oo.ls/feats.html#toughness_crb) feat.\
     > _`defy_death`:_ Set this to "Yes" if you have the [Defy Death](https://pf2oo.ls/feats.html#defy%20death_loag) feat.\
-    > _`mountains_stoutness`:_ Set this to "Yes" if you have the [Mountain's Stoutness](https://pf2oo.ls/feats.html#mountain's%20stoutness_crb) feat.
+    > _`mountains_stoutness`:_ Set this to "Yes" if you have the [Mountain's Stoutness](https://pf2oo.ls/feats.html#mountain's%20stoutness_crb) feat.\
+    > _`count`:_ By default, this command only rolls one recovery check. You can use this option to make it roll more.
+
+  - **`/roll table`**\
+    This command lets you roll on a table. The table doesn't need to actually be a 'random table' with a die roll in the header—you can use it to get a random row from any table (with some obscure exceptions). Useful if you want inspiration rather than adjudication.
+    > _`name` (required):_ The name of the table on which you want to roll.
+
+  - `/roll critical`\
+    This group serves a shorthand for using `/roll table` to draw a card from the critical hit/fumble decks (which are represented as random tables in [Pf2eTools](https://pf2oo.ls/tables.html#critical%20fumble%20deck%3a%20melee_cfd,flstsource:da=0~lotg=0~som=0~gmg=0~crb=0~logm=0~g%26g=0,flopsource:extend)).
+    > _`attack` (required):_ The type of attack you're making. This determines which row of the card is read off.
+
+    - **`/roll critical fumble`**\
+      Draws a random effect from the critical fumble deck.
+
+    - **`/roll critical hit`**\
+      Draws a random effect from the critical hit deck.
