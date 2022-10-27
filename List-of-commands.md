@@ -126,7 +126,8 @@ The syntax for the `/roll` commands can be confusing given how many options are 
 
   - **`/roll table`**\
     This command lets you roll on a table. The table doesn't need to actually be a 'random table' with a die roll in the header—you can use it to get a random row from any table (with some obscure exceptions). Useful if you want inspiration rather than adjudication.
-    > _`name` (required):_ The name of the table on which you want to roll.
+    > _`name` (required):_ The name of the table on which you want to roll.\
+    > _`count`:_ By default, this command only rolls one recovery check. You can use this option to make it roll more.
 
   - `/roll critical`\
     This group serves a shorthand for using `/roll table` to draw a card from the critical hit/fumble decks (which are represented as random tables in [Pf2eTools](https://pf2oo.ls/tables.html#critical%20fumble%20deck%3a%20melee_cfd,flstsource:da=0~lotg=0~som=0~gmg=0~crb=0~logm=0~g%26g=0,flopsource:extend)).
