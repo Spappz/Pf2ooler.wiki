@@ -61,6 +61,9 @@ Pf2ooler has many commands available. This page keeps a record of all of them in
     - **`/lookup deity statblock`**\
     Looks up a deity's statblock. This uses the standard form introduced in _Lost Omens: Gods & Magic_, so some 'unique' statistics, such as Sacred Animal, aren't included.
 
+  - **`/lookup event`**\
+    Looks up a rare event (introduced in *Lost Omens: Travel Guide* page 112).
+
   - `/lookup familiar`\
     Familiar-specific commands are in this group.
 
