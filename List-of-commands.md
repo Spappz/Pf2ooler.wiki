@@ -105,7 +105,7 @@ The syntax for the `/roll` commands can be confusing given how many options are 
   - **`/roll dice`**\
     This is your general-purpose command to roll arbitrary dice. Should be fairly self-explanatory.
     > _`dice` (required):_ The [dice string](https://dice-roller.github.io/documentation/guide/notation/) you want to roll.\
-    > _`count`:_ By default, the command rolls `dice` once. You can use this option to make it roll more.
+    > _`count`:_ By default, the command rolls _`dice`_ once. You can use this option to make it roll more.
 
   - **`/roll check`**\
     This command lets you roll checks as per Pathfinder 2e's rules. It's got slightly nicer formatting than `/roll dice`, so I recommend using it if you are making a check! Sending the command with no options just rolls a d20 with no modifiers (i.e. a flat check).
