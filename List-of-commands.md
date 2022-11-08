@@ -107,12 +107,12 @@ The syntax for the `/roll` commands can be confusing given how many options are 
 
   - **`/roll dice`**\
     This is your general-purpose command to roll arbitrary dice. Should be fairly self-explanatory.
-    > _`dice` (required):_ The [dice string](https://dice-roller.github.io/documentation/guide/notation/) you want to roll.\
+    > _`dice` (required):_ The [dice notation](https://dice-roller.github.io/documentation/guide/notation/) you want to roll.\
     > _`count`:_ By default, the command rolls _`dice`_ once. You can use this option to make it roll more.
 
   - **`/roll check`**\
-    This command lets you roll checks as per Pathfinder 2e's rules. It's got slightly nicer formatting than `/roll dice`, so I recommend using it if you are making a check! Sending the command with no options just rolls a d20 with no modifiers (i.e. a flat check).
-    > _`modifiers`:_ Enter any modifiers here. The string is assumed to start with a `+`, so you don't need to enter that yourself.\
+    This command lets you roll checks as per Pathfinder 2e's rules. It's got slightly nicer formatting than `/roll dice`, so I recommend using it if you're actually making a check!
+    > _`modifiers`:_ Enter any modifiers here. The string is assumed to start with a `+`, so you don't need to enter that yourself. Full [dice notation](https://dice-roller.github.io/documentation/guide/notation/) is accepted too. Leaving this blank just rolls a d20 with no modifiers (i.e. a flat check).\
     > _`dc`:_ If you enter a DC for the check, Pf2ooler will also display it and the degree of success.\
     > _`count`:_ By default, the command only makes one check. You can use this option to make it roll more.
 
@@ -128,7 +128,7 @@ The syntax for the `/roll` commands can be confusing given how many options are 
     > _`count`:_ By default, this command only rolls one recovery check. You can use this option to make it roll more.
 
   - **`/roll table`**\
-    This command lets you roll on a table. The table doesn't need to actually be a 'random table' with a die roll in the header—you can use it to get a random row from any table (with some obscure exceptions). Useful if you want inspiration rather than adjudication.
+    This command lets you roll on a table. The table doesn't need to actually be a 'random table' with a die roll in the header—you can use it to get a random row from any table (with some obscure exceptions). Useful if you want inspiration rather than adjudication, though it of course works for that too.
     > _`name` (required):_ The name of the table on which you want to roll.\
     > _`count`:_ By default, this command only rolls on the table once. You can use this option to make it roll more (repeats possible).
 
