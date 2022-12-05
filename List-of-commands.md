@@ -23,7 +23,7 @@ Pf2ooler has many commands available. This page keeps a record of all of them in
 
 - `/lookup`\
   All the data-look-up commands are in this group.
-  > _`name` (required):_ All `/lookup` commands require the name of the thing you're trying to look up. This name doesn't need to be complete (e.g. "bnob" will match [Hobnobber](https://pf2oo.ls/feats.html#hobnobber_crb)), but it does need to be spelt correctly (e.g. "honbobber" will _not_ match).
+  > _`name` (required):_ All `/lookup` commands require the name of the thing you're trying to look up. This name doesn't need to be complete (e.g. "bnob" will match [Hobnobber](https://pf2oo.ls/feats.html#hobnobber_crb)), but it does need to be spelt correctly (e.g. "honbobber" will _not_ match). You can also get the bot to select a random entity from its database by using the name "!random".
 
   - **`/lookup action`**\
   Looks up an action or activity. Note this isn't limited to just basic actions; actions specific to classes, ancestries, etc. are included, as are some actions in adventure paths.
@@ -76,6 +76,18 @@ Pf2ooler has many commands available. This page keeps a record of all of them in
   - **`/lookup heritage`**\
     Looks up a heritage, including versatile heritages.
 
+  - `/lookup item`\
+    Item-specific commands are in this group, though currently it's a bit sparse!
+
+    - **`/lookup item group`**\
+      Looks up a weapon/armour group's specialisation effect.
+
+  - `/lookup relic`\
+    This group is currently a bit of a dummy, only existing so `/lookup relic gift` reads intuitively.
+
+    - **`/lookup relic gift`**\
+      Looks up a relic gift.
+
   - **`/lookup ritual`**\
     Looks up a ritual.
 
@@ -91,18 +103,12 @@ Pf2ooler has many commands available. This page keeps a record of all of them in
   - **`/lookup trait`**\
     Looks up a trait.
 
-  - `/lookup weapon`\
-    This group is a bit of a dummy, only existing so `/lookup weapon group` reads intuitively.
-
-    - **`/lookup weapon group`**\
-      Looks up a critical specialisation group's effect.
-
 # Dice-rolling and randomness
 
 The syntax for the `/roll` commands can be confusing given how many options are available, so I recommend experimenting a bit to get a feel.
 
 - `/roll`\
-  All dice- and randomness-related commands are in this group.
+  All dice-related commands are in this group.
   > _`description`:_ All `/roll` commands let you include a description, which will be posted along with the result. Useful if you want a record of what the roll was for.
 
   - **`/roll dice`**\
@@ -132,13 +138,23 @@ The syntax for the `/roll` commands can be confusing given how many options are 
     > _`name` (required):_ The name of the table on which you want to roll.\
     > _`count`:_ By default, this command only rolls on the table once. You can use this option to make it roll more (repeats possible).
 
-  - `/roll critical`\
+- `/draw`\
+  All card-related commands are in this group.
+    > _`count`:_ By default, all `/draw` commands only draw one card. You can use this option to make them draw more (repeats possible).\
+  > _`description`:_ All `/draw` commands let you include a description, which will be posted along with the result. Useful if you want a record of what the roll was for.
+
+  - `/draw critical`\
     This group serves a shorthand for using `/roll table` to draw a card from the critical hit/fumble decks (which are represented as random tables in [Pf2eTools](https://pf2oo.ls/tables.html#critical%20fumble%20deck%3a%20melee_cfd,flstsource:da=0~lotg=0~som=0~gmg=0~crb=0~logm=0~g%26g=0,flopsource:extend)).
     > _`attack` (required):_ The type of attack you're making. This determines which row of the card is read off.\
-    > _`count`:_ By default, this command only draws one card. You can use this option to make it draw more (repeats possible).
 
-    - **`/roll critical fumble`**\
-      Draws a random effect from the critical fumble deck.
+    - **`/draw critical fumble`**\
+      Draws a random card from the critical fumble deck and displays the effect depending on _`attack`_.
 
-    - **`/roll critical hit`**\
-      Draws a random effect from the critical hit deck.
+    - **`/draw critical hit`**\
+      Draws a random card from the critical hit deck and displays the respective effect depending on _`attack`_.
+
+  - `/draw hero`\
+    This group only exists so that `/draw hero point` reads intuitively.
+
+    - **`/draw hero point`**\
+      Draws a random card from the hero point deck.
