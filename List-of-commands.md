@@ -44,10 +44,13 @@ Pf2ooler has many commands available. This page keeps a record of all of them in
   Looks up a condition.
 
   - `/lookup creature`\
-  Creature-specific commands are in this group, although currently it's a bit sparse!
+  Creature-specific commands are in this group. The much anticipated `/lookup creature statblock` will find its way here soon!
 
     - **`/lookup creature ability`**\
     Looks up a standard creature ability, such as [Darkvision](https://pf2oo.ls/abilities.html#darkvision_b1) or [Swallow Whole](https://pf2oo.ls/abilities.html#swallow%20whole_b1).
+
+    - **`/lookup creature image`**\
+    Looks up and displays a creature's artwork, if it's available on the [Archives of Nethys](https://2e.aonprd.com/).
 
   - `/lookup deity`\
   Deity-specific commands are in this group.
