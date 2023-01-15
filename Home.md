@@ -14,19 +14,29 @@ If you don't share a server or are having trouble with the bot, you can use [thi
 
 ## ... follow updates
 
-Bot news is announced in the **#pf2ooler** channel of the [Pf2eTools Discord server](https://discord.gg/2hzNxErtVu). Grab the `@Tooler` role from **#role-selection** if you want to be pinged when this occurs (promise no spam!), or subscribe to the **#pf2ooler** channel have announcements cross-posted to another server (even if you leave the Pf2eTools server).
+Bot news is announced in the **`#pf2ooler`** channel of the [Pf2eTools Discord server](https://discord.gg/2hzNxErtVu). Grab the `@Tooler` role from **#role-selection** if you want to be pinged when this occurs (promise no spam!), or subscribe to the **`#pf2ooler`** channel have announcements cross-posted to another server (even if you leave the Pf2eTools server).
 
-## ... report a bug or typo
+## ... report a bug, typo, or other error
 
-In the interest of my sanity, you can get my attention in just one place: the [Pf2eTools Discord server](https://discord.gg/2hzNxErtVu). We've got some systems set up there to keep things organised. The best course of action for reporting errors depends on whether the problem is with a `/lookup` embed or not.
+Pf2ooler sources its `/lookup` data from [Pf2eTools](https://github.com/Pf2eToolsOrg/Pf2eTools/). This means that if there's a problem in their data, that problem transfers to Pf2ooler. Since we have a shared interest in accurate and well-formatted data, **Pf2ooler support can be found on the [Pf2eTools Discord server](https://discord.gg/2hzNxErtVu)**. Everything in this section refers to that server, so please do join it!
 
-#### A `/lookup` embed has an error
+The best course of action for reporting errors depends on it's nature. Please read the below carefully to help us fix the problem as quickly as possible.
 
-Pf2ooler sources its `/lookup` data from [Pf2eTools](https://github.com/Pf2eToolsOrg/Pf2eTools/). This means that if there's a problem in their data, that problem transfers to Pf2ooler. So, if the problem is just a typo, first check if it also exists in [Pf2eTools](https://pf2oo.ls). If so, report it to them via the **#typos** channel, and once it's fixed Pf2ooler will update to match.
+#### A `/lookup` result has an error
 
-If [Pf2eTools](https://pf2oo.ls) doesn't show the typo, then please make a bug report via `/bugreport identifier:Pf2ooler`.
+If the problem is just a typo, first check if that typo also exists in [Pf2eTools](https://pf2oo.ls). If so, report it to them via the **`#typos`** channel; once it's fixed, Pf2ooler will update to match.
+
+If [Pf2eTools](https://pf2oo.ls) doesn't show the typo, then please make a bug report with the `/bugreport identifier:Pf2ooler`.
 
 (Please note that, due to Discord limitations, some formatting can't yet be displayed. This includes tables and embedded statblocks. Until I figure out a workaround, this is less a bug and more ~~a feature~~ just the way things are. Ideas welcome though!)
+
+#### A `/lookup` result is missing
+
+If the problem is missing content entirely, please first check whether the content exists on [Pf2eTools](https://pf2oo.ls). If so, please make a bug report via `/bugreport identifier:Pf2ooler`.
+
+If the content doesn't exist on [Pf2eTools](https://pf2oo.ls), try searching for other content from the same publication on the website. If other content from the same publication _can_ be found on [Pf2eTools](https://pf2oo.ls), please report the missing content in the **`#typos`** channel.
+
+If you _can't_ find anything from that publication, then unfortunately it hasn't yet been converted and is currently unavailable. Although we try to add everything as quickly as possible, sometimes this isn't so feasible (e.g. the site needs an update first). We also prioritise main-line releases over more obscure publications, such as Pathfinder Society content and Paizo blog posts. You can follow the progress we're making [here](https://github.com/orgs/Pf2eToolsOrg/projects/1)!
 
 #### Something else is wrong
 
