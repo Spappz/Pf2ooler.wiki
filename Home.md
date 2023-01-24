@@ -20,19 +20,19 @@ Bot news is announced in the **`#pf2ooler`** channel of the [Pf2eTools Discord s
 
 Pf2ooler sources its `/lookup` data from [Pf2eTools](https://github.com/Pf2eToolsOrg/Pf2eTools/). This means that if there's a problem in their data, that problem transfers to Pf2ooler. Since we have a shared interest in accurate and well-formatted data, **Pf2ooler support can be found on the [Pf2eTools Discord server](https://discord.gg/2hzNxErtVu)**. Everything in this section refers to that server, so please do join it!
 
-The best course of action for reporting errors depends on it's nature. Please read the below carefully to help us fix the problem as quickly as possible.
+The best course of action for reporting errors depends on its nature. Please read the below carefully to help us fix the problem as quickly as possible.
 
-#### A `/lookup` result has an error
+#### A `/lookup` result is incorrect
 
 If the problem is just a typo, first check if that typo also exists in [Pf2eTools](https://pf2oo.ls). If so, report it to them via the **`#typos`** channel; once it's fixed, Pf2ooler will update to match.
 
-If [Pf2eTools](https://pf2oo.ls) doesn't show the typo, then please make a bug report with the `/bugreport identifier:Pf2ooler`.
+If [Pf2eTools](https://pf2oo.ls) doesn't show the typo, or if the problem is more significant, then please make a bug report with the `/bugreport identifier:Pf2ooler`.
 
 (Please note that, due to Discord limitations, some formatting can't yet be displayed. This includes tables and embedded statblocks. Until I figure out a workaround, this is less a bug and more ~~a feature~~ just the way things are. Ideas welcome though!)
 
-#### A `/lookup` result is missing
+#### The `/lookup` result I expected is missing
 
-If the problem is missing content entirely, please first check whether the content exists on [Pf2eTools](https://pf2oo.ls). If so, please make a bug report via `/bugreport identifier:Pf2ooler`.
+Please first check whether the content exists on [Pf2eTools](https://pf2oo.ls). If it does, please make a bug report via `/bugreport identifier:Pf2ooler`.
 
 If the content doesn't exist on [Pf2eTools](https://pf2oo.ls), try searching for other content from the same publication on the website. If other content from the same publication _can_ be found on [Pf2eTools](https://pf2oo.ls), please report the missing content in the **`#typos`** channel.
 
