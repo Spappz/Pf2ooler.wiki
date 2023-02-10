@@ -85,6 +85,9 @@ Pf2ooler has many commands available. This page keeps a record of all of them in
     - **`/lookup item group`**\
       Looks up a weapon/armour group's specialisation effect.
 
+    - **`/lookup item statblock`**\
+      Looks up a 'base' (non-magical) weapon, armour, or shield statblock. Adventuring equipment and magic items coming Soon™!
+
   - `/lookup relic`\
     This group is currently a bit of a dummy, only existing so `/lookup relic gift` reads intuitively.
 
@@ -117,16 +120,19 @@ The syntax for the `/roll` commands can be confusing given how many options are 
   - **`/roll dice`**\
     This is your general-purpose command to roll arbitrary dice. Should be fairly self-explanatory.
     > _`dice` (required):_ The [dice notation](https://dice-roller.github.io/documentation/guide/notation/) you want to roll.\
-    > _`count`:_ By default, the command rolls _`dice`_ once. You can use this option to make it roll more.
+    > _`count`:_ By default, the command rolls _`dice`_ once. You can use this option to make it roll more.\
+    > _`secret`:_ The usual "Yes" option is replaced with two options: "Invisible" and "Spoilered". "Invisible" [hides the response](https://support.discord.com/hc/en-us/articles/1500000580222-Ephemeral-Messages-FAQ) as normal, while "Spoilered" posts the message publicly but hides all the rolls and totals with spoilers.
 
   - **`/roll check`**\
     This command lets you roll checks as per Pathfinder 2e's rules. It's got slightly nicer formatting than `/roll dice`, so I recommend using it if you're actually making a check!
     > _`modifiers`:_ Enter any modifiers here. The string is assumed to start with a `+`, so you don't need to enter that yourself. Full [dice notation](https://dice-roller.github.io/documentation/guide/notation/) is accepted too. Leaving this blank just rolls a d20 with no modifiers (i.e. a flat check).\
     > _`dc`:_ If you enter a DC for the check, Pf2ooler will also display it and the degree of success.\
-    > _`count`:_ By default, the command only makes one check. You can use this option to make it roll more.
+    > _`count`:_ By default, the command only makes one check. You can use this option to make it roll more.\
+    > _`secret`:_ The usual "Yes" option is replaced with two options: "Invisible" and "Spoilered". "Invisible" [hides the response](https://support.discord.com/hc/en-us/articles/1500000580222-Ephemeral-Messages-FAQ) as normal, while "Spoilered" posts the message publicly but hides all the rolls, totals, and degrees of success with spoilers.
 
   - **`/roll character`**\
-    Rolls 4d6dl1 six times. Useful if you're using the [Rolling Ability Scores](https://pf2oo.ls/variantrules.html#rolling%20ability%20scores_crb) variant rule.
+    Rolls 4d6dl1 six times. Useful if you're using the [Rolling Ability Scores](https://pf2oo.ls/variantrules.html#rolling%20ability%20scores_crb) variant rule.\
+    > _`secret`:_ The usual "Yes" option is replaced with two options: "Invisible" and "Spoilered". "Invisible" [hides the response](https://support.discord.com/hc/en-us/articles/1500000580222-Ephemeral-Messages-FAQ) as normal, while "Spoilered" posts the message publicly but hides all the rolls and the total with spoilers.
 
   - **`/roll recovery`**\
     This is a shortcut for rolling a [recovery check](https://pf2oo.ls/quickreference#bookref-quick,3,recovery%20checks,0). The recovery DC is calculated automatically.
@@ -134,7 +140,8 @@ The syntax for the `/roll` commands can be confusing given how many options are 
     > _`toughness`:_ Set this to "Yes" if you have the [Toughness](https://pf2oo.ls/feats.html#toughness_crb) feat.\
     > _`defy_death`:_ Set this to "Yes" if you have the [Defy Death](https://pf2oo.ls/feats.html#defy%20death_loag) feat.\
     > _`mountains_stoutness`:_ Set this to "Yes" if you have the [Mountain's Stoutness](https://pf2oo.ls/feats.html#mountain's%20stoutness_crb) feat.\
-    > _`count`:_ By default, this command only rolls one recovery check. You can use this option to make it roll more.
+    > _`count`:_ By default, this command only rolls one recovery check. You can use this option to make it roll more.\
+    > _`secret`:_ The usual "Yes" option is replaced with two options: "Invisible" and "Spoilered". "Invisible" [hides the response](https://support.discord.com/hc/en-us/articles/1500000580222-Ephemeral-Messages-FAQ) as normal, while "Spoilered" posts the message publicly but hides all the rolls, totals, and degrees of success with spoilers.
 
   - **`/roll table`**\
     This command lets you roll on a table. The table doesn't need to actually be a 'random table' with a die roll in the header—you can use it to get a random row from any table (with some obscure exceptions). Useful if you want inspiration rather than adjudication, though it of course works for that too.
