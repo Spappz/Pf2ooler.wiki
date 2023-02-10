@@ -1,6 +1,6 @@
 Pf2ooler has many commands available. This page keeps a record of all of them in a tree-like structure. Commands you can actually run (terminal nodes) are in **`bold`**. Command options are in _`italic`_.
 
-> _`secret`:_ _All_ commands have a _`secret`_ option, which [hides the response](https://support.discord.com/hc/en-us/articles/1500000580222-Ephemeral-Messages-FAQ) from everyone else when set to "Yes".
+> _`secret`:_ _All_ commands have a _`secret`_ option, which [hides the response](https://support.discord.com/hc/en-us/articles/1500000580222-Ephemeral-Messages-FAQ) from everyone else when set to "Yes". Some [`/roll`](#dice-rolling-and-randomness) commands have extra options too!
 
 # General information
 
@@ -128,7 +128,7 @@ The syntax for the `/roll` commands can be confusing given how many options are 
     > _`modifiers`:_ Enter any modifiers here. The string is assumed to start with a `+`, so you don't need to enter that yourself. Full [dice notation](https://dice-roller.github.io/documentation/guide/notation/) is accepted too. Leaving this blank just rolls a d20 with no modifiers (i.e. a flat check).\
     > _`dc`:_ If you enter a DC for the check, Pf2ooler will also display it and the degree of success.\
     > _`count`:_ By default, the command only makes one check. You can use this option to make it roll more.\
-    > _`secret`:_ The usual "Yes" option is replaced with two options: "Invisible" and "Spoilered". "Invisible" [hides the response](https://support.discord.com/hc/en-us/articles/1500000580222-Ephemeral-Messages-FAQ) as normal, while "Spoilered" posts the message publicly but hides all the rolls, totals, and degrees of success with spoilers.
+    > _`secret`:_ The usual "Yes" option is replaced with two options: "Invisible" and "Spoilered". "Invisible" [hides the response](https://support.discord.com/hc/en-us/articles/1500000580222-Ephemeral-Messages-FAQ) as normal, while "Spoilered" posts the message publicly but hides the DC and all rolls, totals, and degrees of success with spoilers.
 
   - **`/roll character`**\
     Rolls 4d6dl1 six times. Useful if you're using the [Rolling Ability Scores](https://pf2oo.ls/variantrules.html#rolling%20ability%20scores_crb) variant rule.\
@@ -141,7 +141,7 @@ The syntax for the `/roll` commands can be confusing given how many options are 
     > _`defy_death`:_ Set this to "Yes" if you have the [Defy Death](https://pf2oo.ls/feats.html#defy%20death_loag) feat.\
     > _`mountains_stoutness`:_ Set this to "Yes" if you have the [Mountain's Stoutness](https://pf2oo.ls/feats.html#mountain's%20stoutness_crb) feat.\
     > _`count`:_ By default, this command only rolls one recovery check. You can use this option to make it roll more.\
-    > _`secret`:_ The usual "Yes" option is replaced with two options: "Invisible" and "Spoilered". "Invisible" [hides the response](https://support.discord.com/hc/en-us/articles/1500000580222-Ephemeral-Messages-FAQ) as normal, while "Spoilered" posts the message publicly but hides all the rolls, totals, and degrees of success with spoilers.
+    > _`secret`:_ The usual "Yes" option is replaced with two options: "Invisible" and "Spoilered". "Invisible" [hides the response](https://support.discord.com/hc/en-us/articles/1500000580222-Ephemeral-Messages-FAQ) as normal, while "Spoilered" posts the message publicly but hides the DC and all rolls, totals, and degrees of success with spoilers.
 
   - **`/roll table`**\
     This command lets you roll on a table. The table doesn't need to actually be a 'random table' with a die roll in the header—you can use it to get a random row from any table (with some obscure exceptions). Useful if you want inspiration rather than adjudication, though it of course works for that too.
