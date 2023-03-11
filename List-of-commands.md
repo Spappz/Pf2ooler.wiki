@@ -52,6 +52,9 @@ Pf2ooler has many commands available. This page keeps a record of all of them in
     - **`/lookup creature image`**\
     Looks up and displays a creature's artwork, if it's available on the [Archives of Nethys](https://2e.aonprd.com/).
 
+    - **`/lookup creature summary`**\
+    Looks up and displays an abridged version of a creature's statblock.
+
   - `/lookup deity`\
   Deity-specific commands are in this group.
 
@@ -168,3 +171,6 @@ The syntax for the `/roll` commands can be confusing given how many options are 
 
     - **`/draw hero point`**\
       Draws a random card from the hero point deck.
+
+- `/random`\
+  The `/random` group is exactly like the `/lookup` group, except it chooses a random one for you!
