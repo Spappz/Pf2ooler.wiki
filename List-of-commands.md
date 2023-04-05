@@ -134,7 +134,7 @@ The syntax for the `/roll` commands can be confusing given how many options are 
     > _`secret`:_ The usual "Yes" option is replaced with two options: "Invisible" and "Spoilered". "Invisible" [hides the response](https://support.discord.com/hc/en-us/articles/1500000580222-Ephemeral-Messages-FAQ) as normal, while "Spoilered" posts the message publicly but hides the DC and all rolls, totals, and degrees of success with spoilers.
 
   - **`/roll character`**\
-    Rolls 4d6dl1 six times. Useful if you're using the [Rolling Ability Scores](https://pf2oo.ls/variantrules.html#rolling%20ability%20scores_crb) variant rule.\
+    Rolls 4d6dl1 six times. Useful if you're using the [Rolling Ability Scores](https://pf2oo.ls/variantrules.html#rolling%20ability%20scores_crb) variant rule.
     > _`secret`:_ The usual "Yes" option is replaced with two options: "Invisible" and "Spoilered". "Invisible" [hides the response](https://support.discord.com/hc/en-us/articles/1500000580222-Ephemeral-Messages-FAQ) as normal, while "Spoilered" posts the message publicly but hides all the rolls and the total with spoilers.
 
   - **`/roll recovery`**\
@@ -158,7 +158,7 @@ The syntax for the `/roll` commands can be confusing given how many options are 
 
   - `/draw critical`\
     This group serves a shorthand for using `/roll table` to draw a card from the critical hit/fumble decks (which are represented as random tables in [Pf2eTools](https://pf2oo.ls/tables.html#critical%20fumble%20deck%3a%20melee_cfd,flstsource:da=0~lotg=0~som=0~gmg=0~crb=0~logm=0~g%26g=0,flopsource:extend)).
-    > _`attack` (required):_ The type of attack you're making. This determines which row of the card is read off.\
+    > _`attack` (required):_ The type of attack you're making. This determines which row of the card is read off.
 
     - **`/draw critical fumble`**\
       Draws a random card from the critical fumble deck and displays the effect depending on _`attack`_.
