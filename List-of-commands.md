@@ -23,7 +23,7 @@ Pf2ooler has many commands available. This page keeps a record of all of them in
 
 - `/lookup`\
   All the data-look-up commands are in this group.
-  > _`name` (required):_ All `/lookup` commands require the name of the thing you're trying to look up. This name doesn't need to be complete (e.g. "bnob" will match [Hobnobber](https://pf2oo.ls/feats.html#hobnobber_crb)), but it does need to be spelt correctly (e.g. "honbobber" will _not_ match). You can also get the bot to select a random entity from its database by using the name "!random".
+  > _`name` (required):_ All `/lookup` commands require the name of the thing you're trying to look up. This name is case-insensitive and doesn't need to be complete (e.g. "bnob" will match [Hobnobber](https://pf2oo.ls/feats.html#hobnobber_crb)), but it does need to be spelt correctly (e.g. "honbobber" will _not_ match).
 
   - **`/lookup action`**\
   Looks up an action or activity. Note this isn't limited to just basic actions; actions specific to classes, ancestries, etc. are included, as are some actions in adventure paths.
