@@ -14,7 +14,7 @@ If you don't share a server or are having trouble with the bot, you can use [thi
 
 ## ... follow updates
 
-Bot news is announced in the **`#pf2ooler`** channel of the [Pf2eTools Discord server](https://discord.gg/2hzNxErtVu). Grab the `@Tooler` role from **#role-selection** if you want to be pinged when this occurs (promise no spam!), or subscribe to the **`#pf2ooler`** channel have announcements cross-posted to another server (even if you leave the Pf2eTools server).
+Bot news is announced in the **`#pf2ooler`** channel of the [Pf2eTools Discord server](https://discord.gg/2hzNxErtVu). Grab the `@Tooler` role if you want to be pinged when this occurs (promise no spam!), or subscribe to the **`#pf2ooler`** channel have announcements cross-posted to another server (even if you leave the Pf2eTools server).
 
 ## ... report a bug, typo, or other error
 
@@ -36,7 +36,7 @@ Please first check whether the content exists on [Pf2eTools](https://pf2oo.ls). 
 
 If the content doesn't exist on [Pf2eTools](https://pf2oo.ls), try searching for other content from the same publication on the website. If other content from the same publication _can_ be found on [Pf2eTools](https://pf2oo.ls), please report the missing content in the **`#typos`** channel.
 
-If you _can't_ find anything from that publication, then unfortunately it hasn't yet been converted and is currently unavailable. Although we try to add everything as quickly as possible, sometimes this isn't so feasible (e.g. the site needs an update first). We also prioritise main-line releases over more obscure publications, such as Pathfinder Society content and Paizo blog posts. You can follow the progress we're making [here](https://github.com/orgs/Pf2eToolsOrg/projects/1)!
+If you _can't_ find anything from that publication, then unfortunately it hasn't yet been converted and is currently unavailable. Although we try to add everything as quickly as possible, sometimes this isn't so feasible (e.g. the site needs an update first, or we're just a bit overloaded in life!). We also prioritise main-line releases over more obscure publications, such as Pathfinder Society content and Paizo blog posts. You can follow the progress we're making [here](https://github.com/orgs/Pf2eToolsOrg/projects/1)!
 
 #### Something else is wrong
 
