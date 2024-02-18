@@ -14,7 +14,9 @@ If you don't share a server or are having trouble with the bot, you can use [thi
 
 ## ... follow updates
 
-Bot news is announced in the **`#pf2ooler`** channel of the [Pf2eTools Discord server](https://discord.gg/2hzNxErtVu). Grab the `@Tooler` role if you want to be pinged when this occurs (promise no spam!), or subscribe to the **`#pf2ooler`** channel have announcements cross-posted to another server (even if you leave the Pf2eTools server).
+Bot updates and news are announced in the **`#changelogs`** and **`#announcements`** channels of the [Pf2eTools Discord server](https://discord.gg/2hzNxErtVu) respectively. Grab the `@Tooler` role from the "Channels & roles" pseudo-channel if you want to be pinged when either occurs (promise no spam!), or subscribe to the channels have posts sent to another server (even if you leave the Pf2eTools server).
+
+There's also the **`#pf2ooler`** channel, where minor tidbits are sporadically shown off.
 
 ## ... report a bug, typo, or other error
 
@@ -22,21 +24,21 @@ Pf2ooler sources its `/lookup` data from [Pf2eTools](https://github.com/Pf2eTool
 
 The best course of action for reporting errors depends on its nature. Please read the below carefully to help us fix the problem as quickly as possible.
 
+#### The `/lookup` result I expected is missing
+
+Please first check whether the content exists on [Pf2eTools](https://pf2oo.ls). **If it does**, please make a bug report via `/bugreport identifier:Pf2ooler`.
+
+**If the content doesn't exist** on [Pf2eTools](https://pf2oo.ls), try searching for other content from the same publication on the website. If other content from the same publication _can_ be found on [Pf2eTools](https://pf2oo.ls), please report the missing content in the **`#typos`** channel.
+
+If you _can't_ find anything from that publication, then unfortunately it hasn't yet been converted and is currently unavailable. Although we try to add everything as quickly as possible, sometimes this isn't so feasible (e.g. the site needs an update first, or we're just a bit overloaded in life!). We also prioritise main-line releases over more obscure publications, such as Pathfinder Society content and Paizo blog posts. You can follow the progress we're making [here](https://github.com/orgs/Pf2eToolsOrg/projects/1)!
+
 #### A `/lookup` result is incorrect
 
 If the problem is just a typo, first check if that typo also exists in [Pf2eTools](https://pf2oo.ls). If so, report it to them via the **`#typos`** channel; once it's fixed, Pf2ooler will update to match.
 
-If [Pf2eTools](https://pf2oo.ls) doesn't show the typo, or if the problem is more significant, then please make a bug report with the `/bugreport identifier:Pf2ooler`.
+If [Pf2eTools](https://pf2oo.ls) doesn't show the typo, or if the problem is more significant, then please make a bug report via `/bugreport identifier:Pf2ooler`.
 
 (Please note that, due to Discord limitations, some formatting can't yet be displayed. This includes tables and embedded statblocks. Until I figure out a workaround, this is less a bug and more ~~a feature~~ just the way things are. Ideas welcome though!)
-
-#### The `/lookup` result I expected is missing
-
-Please first check whether the content exists on [Pf2eTools](https://pf2oo.ls). If it does, please make a bug report via `/bugreport identifier:Pf2ooler`.
-
-If the content doesn't exist on [Pf2eTools](https://pf2oo.ls), try searching for other content from the same publication on the website. If other content from the same publication _can_ be found on [Pf2eTools](https://pf2oo.ls), please report the missing content in the **`#typos`** channel.
-
-If you _can't_ find anything from that publication, then unfortunately it hasn't yet been converted and is currently unavailable. Although we try to add everything as quickly as possible, sometimes this isn't so feasible (e.g. the site needs an update first, or we're just a bit overloaded in life!). We also prioritise main-line releases over more obscure publications, such as Pathfinder Society content and Paizo blog posts. You can follow the progress we're making [here](https://github.com/orgs/Pf2eToolsOrg/projects/1)!
 
 #### Something else is wrong
 
@@ -48,7 +50,7 @@ Suggestions are tracked in the [Pf2eTools Discord server](https://discord.gg/2hz
 
 ## ... ask a question
 
-Just drop a message in the **#pf2ooler** channel of the [Pf2eTools Discord server](https://discord.gg/2hzNxErtVu). I'll get to you when I can!
+Just drop a message in the **#pf2ooler** channel of the [Pf2eTools Discord server](https://discord.gg/2hzNxErtVu). I usually respond pretty quickly!
 
 ## ... support the developer
 
